@@ -1,0 +1,15 @@
+<h2>Summary</h2>
+
+<p>Total tasks: {{ taskService.getTaskCount() }}</p>
+<p>Completed tasks: {{ taskService.getCompletedCount() }}</p>
+<p>Pending tasks: {{ taskService.getPendingCount() }}</p>
+
+<h3>Task Details</h3>
+<ul>
+  <li *ngFor="let task of taskService.getTasks()">
+    {{ task.user }} added "{{ task.title }}" 
+    <span [style.color]="task.completed ? 'green' : 'red'">
+      ({{ task.completed ? 'Completed' : 'Pending' }})
+    </span>
+  </li>
+</ul>

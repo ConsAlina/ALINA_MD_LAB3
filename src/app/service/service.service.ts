@@ -10,7 +10,7 @@ export interface Task {
 @Injectable({
   providedIn: 'root'
 })
-export class ServiceService {
+export class TaskService {
   private tasks: Task[] = [];
   private nextId = 1;
 
